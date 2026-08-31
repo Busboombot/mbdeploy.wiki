@@ -1,10 +1,8 @@
----
-title: Overview and installation
-blurb: What mbdeploy solves, what it depends on, and how to install it on macOS and Linux.
-order: 10
-updated: 2026-08-27
-tags: [install, pyocd, raspberry-pi]
----
+# Overview and installation
+
+> What mbdeploy solves, what it depends on, and how to install it on macOS and Linux.
+
+<!-- meta: {"order":10,"tags":["install","pyocd","raspberry-pi"],"updated":"2026-08-27"} -->
 
 # Overview and installation
 

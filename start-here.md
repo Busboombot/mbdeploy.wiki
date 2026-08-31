@@ -1,10 +1,8 @@
----
-title: Start here
-blurb: What mbdeploy is, where the machines are documented, and what is still missing.
-order: 0
-updated: 2026-08-27
-tags: ["micro:bit", pyocd, deployment, mdns]
----
+# Start here
+
+> What mbdeploy is, where the machines are documented, and what is still missing.
+
+<!-- meta: {"order":0,"tags":["micro:bit","pyocd","deployment","mdns"],"updated":"2026-08-27"} -->
 
 # mbdeploy
 

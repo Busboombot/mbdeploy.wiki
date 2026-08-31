@@ -1,10 +1,8 @@
----
-title: Building and flashing
-blurb: What deploy actually runs, how a locked nRF is recovered automatically, and why pyOCD's output is streamed.
-order: 40
-updated: 2026-08-27
-tags: [pyocd, flash, approtect]
----
+# Building and flashing
+
+> What deploy actually runs, how a locked nRF is recovered automatically, and why pyOCD's output is streamed.
+
+<!-- meta: {"order":40,"tags":["pyocd","flash","approtect"],"updated":"2026-08-27"} -->
 
 # Building and flashing
 

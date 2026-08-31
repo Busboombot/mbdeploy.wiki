@@ -1,10 +1,8 @@
----
-title: Deploying the daemon
-blurb: Installing mbdeploy serve as a systemd service on a node with boards attached — and where the actual machines are documented.
-order: 70
-updated: 2026-08-27
-tags: [systemd, deployment, raspberry-pi, operations]
----
+# Deploying the daemon
+
+> Installing mbdeploy serve as a systemd service on a node with boards attached — and where the actual machines are documented.
+
+<!-- meta: {"order":70,"tags":["systemd","deployment","raspberry-pi","operations"],"updated":"2026-08-27"} -->
 
 # Deploying the daemon
 

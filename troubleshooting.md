@@ -1,10 +1,8 @@
----
-title: Troubleshooting
-blurb: The failures that look like bugs and are not, and the ones that are.
-order: 80
-updated: 2026-08-27
-tags: [troubleshooting, operations]
----
+# Troubleshooting
+
+> The failures that look like bugs and are not, and the ones that are.
+
+<!-- meta: {"order":80,"tags":["troubleshooting","operations"],"updated":"2026-08-27"} -->
 
 # Troubleshooting
 

@@ -1,10 +1,8 @@
----
-title: The fleet daemon
-blurb: serve, its two mDNS services, both wire protocols verbatim, and the exclusivity rules between them.
-order: 50
-updated: 2026-08-27
-tags: [serve, mdns, protocol, daemon]
----
+# The fleet daemon
+
+> serve, its two mDNS services, both wire protocols verbatim, and the exclusivity rules between them.
+
+<!-- meta: {"order":50,"tags":["serve","mdns","protocol","daemon"],"updated":"2026-08-27"} -->
 
 # The fleet daemon (`serve`)
 

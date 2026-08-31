@@ -1,10 +1,8 @@
----
-title: The remote client
-blurb: --remote on list, connect, and deploy — how a board is found on the LAN, and which flags stop meaning anything.
-order: 60
-updated: 2026-08-27
-tags: [remote, mdns, client]
----
+# The remote client
+
+> --remote on list, connect, and deploy — how a board is found on the LAN, and which flags stop meaning anything.
+
+<!-- meta: {"order":60,"tags":["remote","mdns","client"],"updated":"2026-08-27"} -->
 
 # The remote client (`--remote`)
 

@@ -1,10 +1,8 @@
----
-title: Command reference
-blurb: Every subcommand and flag, the exit-code contract, and the stdout/stderr split.
-order: 30
-updated: 2026-08-27
-tags: [cli, reference, exit-codes]
----
+# Command reference
+
+> Every subcommand and flag, the exit-code contract, and the stdout/stderr split.
+
+<!-- meta: {"order":30,"tags":["cli","reference","exit-codes"],"updated":"2026-08-27"} -->
 
 # Command reference
 

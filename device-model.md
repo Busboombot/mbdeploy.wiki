@@ -1,10 +1,8 @@
----
-title: The device model
-blurb: Two chips and two identities, what the registry stores, and how a target string is resolved.
-order: 20
-updated: 2026-08-27
-tags: [registry, swd, targeting]
----
+# The device model
+
+> Two chips and two identities, what the registry stores, and how a target string is resolved.
+
+<!-- meta: {"order":20,"tags":["registry","swd","targeting"],"updated":"2026-08-27"} -->
 
 # The device model
 
