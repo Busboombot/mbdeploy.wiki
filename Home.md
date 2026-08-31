@@ -17,4 +17,4 @@
 
 ---
 
-> 🔒 **Internal:** Machine names, IPs, credentials → [robot-garage.home](http://robot-garage.home/)
+> 🔒 **Internal:** Machine names, IPs, credentials → [mbdeploy private](http://robot-garage.home/mbdeploy)
