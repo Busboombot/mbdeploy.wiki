@@ -1,7 +1,8 @@
-# mbdeploy
+# MB Deploy
 
-> Documentation index — each page is published on the hub.
+> Build micro:bit firmware and flash it to one board or a whole fleet, over USB or across the LAN.
 
+<!-- subsystem: {"org":"Busboombot","title":"MB Deploy","blurb":"Build micro:bit firmware and flash it to one board or a whole fleet, over USB or across the LAN.","order":100} -->
 
 - [Command reference](https://github.com/Busboombot/mbdeploy/wiki/commands) — Every subcommand and flag, the exit-code contract, and the stdout/stderr split.
 - [Deploying the daemon](https://github.com/Busboombot/mbdeploy/wiki/deployment) — Installing mbdeploy serve as a systemd service on a node with boards attached — and where the actual machines are documented.
@@ -12,3 +13,4 @@
 - [The remote client](https://github.com/Busboombot/mbdeploy/wiki/remote-client) — --remote on list, connect, and deploy — how a board is found on the LAN, and which flags stop meaning anything.
 - [Start here](https://github.com/Busboombot/mbdeploy/wiki/start-here) — What mbdeploy is, where the machines are documented, and what is still missing.
 - [Troubleshooting](https://github.com/Busboombot/mbdeploy/wiki/troubleshooting) — The failures that look like bugs and are not, and the ones that are.
+
