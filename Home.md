@@ -14,3 +14,7 @@
 - [Start here](https://github.com/Busboombot/mbdeploy/wiki/start-here) — What mbdeploy is, where the machines are documented, and what is still missing.
 - [Troubleshooting](https://github.com/Busboombot/mbdeploy/wiki/troubleshooting) — The failures that look like bugs and are not, and the ones that are.
 
+
+---
+
+> 🔒 **Internal:** Machine names, IPs, credentials → [[http://robot-garage.home/|robot-garage.home]]
