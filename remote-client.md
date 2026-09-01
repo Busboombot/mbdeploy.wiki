@@ -2,7 +2,7 @@
 
 > --remote on list, connect, and deploy — how a board is found on the LAN, and which flags stop meaning anything.
 
-<!-- meta: {"order":60,"tags":["remote","mdns","client"],"updated":"2026-08-27"} -->
+<!-- meta: {"order":60,"tags":["remote","mdns","client"],"updated":"2026-08-31"} -->
 
 # The remote client (`--remote`)
 
@@ -30,12 +30,20 @@ columns replaced by `HOST`:
 
 ```
 ENUM  DEVICE NAME  COMMON NAME  ROLE          HOST                     UID
-1     gopiv        robot        NEZHA2        <host-address>           9906360200052820…
+1     gopiv        robot        NEZHA2        <hostname>               9906360200052820…
 ```
 
 `CONN` is dropped because a board reached over mDNS is, by construction, live
 right now. `PORT` is dropped because a board carries two different network ports
 — one per service type — and neither is "the" right value for a single column.
+
+`HOST` shows the machine's *name* (since 0.20260831.1, the hostname the daemon
+itself advertises in its mDNS `server` record, tidied of the `.local` suffix —
+no DNS lookup involved, so it works even where the OS refuses reverse lookups
+of private addresses to third-party binaries; a record carrying no server name
+falls back to reverse DNS, then to the raw address). Display only:
+`connect`/`deploy` always dial the literal address the daemon advertised, never
+a displayed name.
 
 A board that answers on only one of the two service types (its daemon has one
 listener up, or the browse caught it mid-registration) still produces exactly one
