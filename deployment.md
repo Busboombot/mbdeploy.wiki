@@ -2,7 +2,7 @@
 
 > Installing mbdeploy serve as a systemd service on a node with boards attached — and where the actual machines are documented.
 
-<!-- meta: {"order":70,"tags":["systemd","deployment","raspberry-pi","operations"],"updated":"2026-08-27"} -->
+<!-- meta: {"order":70,"tags":["systemd","deployment","raspberry-pi","operations","ansible"],"updated":"2026-08-31"} -->
 
 # Deploying the daemon
 
@@ -25,6 +25,32 @@
 > If you change the fleet — a node added or removed, a board moved, an install
 > path or service changed, a daemon down — update that page in the same piece of
 > work.
+
+## The repeatable path: Ansible
+
+The manual procedure below still works and still explains what actually
+happens on a node, but the normal way to deploy or update the fleet is now the
+Ansible package in [`ansible/` in the repo](https://github.com/Busboombot/mbdeploy/tree/main/ansible):
+
+```bash
+cd ansible
+./build-bundles.sh            # after any code or dependency change
+ansible-playbook deploy.yml   # or --limit <host>,<host>
+```
+
+It exists because the fleet nodes have **no internet access**: every Python
+dependency travels as a per-architecture wheel bundle (`aarch64` from PyPI,
+`armv6l` from piwheels — where zeroconf has no prebuilt wheel and compiles
+from sdist on the node, a few minutes on a Pi Zero W, first install only).
+The playbook creates the standard layout, installs into the venv with
+`pip --no-index`, installs the systemd system unit via mbdeploy's own
+`serve --install-service --system`, enables and starts it, and verifies the
+daemon is active. It is idempotent; a newer mbdeploy wheel in the bundle
+upgrades the node and restarts the service.
+
+The real inventory (hostnames, credentials) is `ansible/inventory.local.yml`,
+which is **gitignored** — copy `inventory.example.yml` and fill it from the
+internal wiki page above, which remains the record of the actual machines.
 
 ## What a deployment is
 
@@ -189,8 +215,10 @@ you can get to testing unplug/replug without physical access.
 
 ## Upgrading a node
 
-Update the source on the node, reinstall into its environment, then restart the
-unit:
+The Ansible playbook above is the normal way to upgrade — rebuild the bundles
+and rerun it; it restarts the unit only when the installed wheel actually
+changed. By hand: update the source on the node, reinstall into its
+environment, then restart the unit:
 
 ```bash
 systemctl restart mbdeploy
